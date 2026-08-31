@@ -3,6 +3,8 @@ import {
   WrenchScrewdriverIcon,
   CodeBracketIcon,
 } from "@heroicons/react/24/solid";
+import { v4 as uuidv4 } from "uuid";
+
 const exprienceDetails = [
   {
     id: 1,
@@ -71,7 +73,11 @@ export default function Experience() {
 
               <ul className="list-disc flex flex-col items-start justify-center">
                 {description.map((eachdesc) => {
-                  return <li className="text-sm text-stone-800">{eachdesc}</li>;
+                  return (
+                    <li className="text-sm text-stone-800" key={uuidv4()}>
+                      {eachdesc}
+                    </li>
+                  );
                 })}
               </ul>
             </div>
