@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@config "../tailwind.config.ts";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-secondary-100;
+  }
+
+  nav a {
+    @apply font-semibold border-b-2 border-secondary-100 hover:border-b-2 hover:border-secondary-700 transition-colors duration-500;
+  }
+  a,
+  button {
+    cursor: pointer;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@layer components {
+  #backdrop {
+    @apply fixed inset-0 z-50 w-screen h-screen;
+  }
+}
+@layer utilities {
+}
