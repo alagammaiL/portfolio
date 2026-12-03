@@ -7,7 +7,7 @@ export default function Home() {
       <div className="mx-auto ">
         <div>
           <p className="text-sm text-secondary-900 font-bold bg-secondary-200 p-1 rounded-2xl inline">
-            &lt;/&gt; Frontend React Developer
+            &lt;/&gt; Fullstack Developer
           </p>
         </div>
         <div className="mt-4">
@@ -19,8 +19,8 @@ export default function Home() {
         </div>
         <div className="mt-3">
           <p className="text-sm text-stone-500 max-w-sm">
-            Frontend React Developer with 3+ years of experience building
-            scalable and responsible web applications using modern technologies.
+            Fullstack Developer with 3+ years of experience building scalable
+            and responsible web applications using modern technologies.
           </p>
         </div>
         <div className="mt-4">

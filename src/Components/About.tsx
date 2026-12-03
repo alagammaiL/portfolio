@@ -31,7 +31,7 @@ export default function About() {
             <div className="flex flex-col ">
               <p className="text-2xl font-extrabold">3+</p>
               <p className="text-xs font-bold">Years Experience</p>
-              <p className="text-xs text-stone-500">Frontend Development</p>
+              <p className="text-xs text-stone-500">Fullstack Development</p>
             </div>
           </div>
           <div className="flex flex-col gap-4 bg-secondary-100 p-4 rounded-xl shadow-md">

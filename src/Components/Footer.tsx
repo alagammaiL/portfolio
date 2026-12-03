@@ -13,7 +13,7 @@ export default function Footer() {
             Alagammai Lakshmanan
           </div>
           <div className="font-medium text-md text-white">
-            Frontend Developer
+            Fullstack Developer
           </div>
         </div>
       </div>
