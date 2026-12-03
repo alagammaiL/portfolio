@@ -11,6 +11,8 @@ const projectsDetail = [
       "https://the-wild-oasis-website-nextjs-mfnv1822n-paw-patrol2.vercel.app/",
     gitHub: "https://github.com/alagammaiL/the-wild-oasis-website.git",
     imageSrc: "/wild-oasis.png",
+    imageWidth: 1897,
+    imageHeight: 798,
   },
   {
     id: 2,
@@ -21,33 +23,39 @@ const projectsDetail = [
     demoLink: "https://natours-v65z.onrender.com/",
     gitHub: "https://github.com/alagammaiL/natours.git",
     imageSrc: "/natours.png",
+    imageWidth: 1852,
+    imageHeight: 814,
   },
 ];
 export default function Projects() {
   return (
     <div>
-      <div className="flex items-center my-4 md:my-8 flex-col justify-center uppercase font-extrabold text-secondary-900">
+      <h2 className="my-4 flex flex-col items-center justify-center text-center font-extrabold uppercase text-secondary-900 md:my-8">
         Featured Projects
-      </div>
-      <div className="grid grid-rows-1 md:grid-cols-2  gap-12">
+      </h2>
+      <div className="grid grid-cols-1 gap-12 xl:grid-cols-2">
         {projectsDetail.map((project) => {
           return (
-            <div
+            <article
               key={project.id}
-              className="grid grid-rows-1 md:grid-cols-2 gap-6"
+              className="grid min-w-0 grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]"
             >
-              <div className="relative order-2 md:order-1 aspect-[4/3] overflow-hidden rounded-md">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-md">
                 <img
                   src={project.imageSrc}
                   alt={project.name}
+                  width={project.imageWidth}
+                  height={project.imageHeight}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-105"
                 />
               </div>
-              <div className="flex order-1 md:order-2 flex-col gap-2">
-                <h1 className="text-xl font-extrabold tracking-tight">
+              <div className="flex min-w-0 flex-col gap-2">
+                <h3 className="text-xl font-extrabold tracking-tight">
                   {project.name}
-                </h1>
-                <p className="text-xs text-stone-500 ">{project.description}</p>
+                </h3>
+                <p className="text-xs text-stone-600">{project.description}</p>
                 <ul className="flex flex-row gap-2 flex-wrap my-4">
                   {project.techStack.map((tech) => (
                     <li
@@ -78,14 +86,14 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="flex flex-row gap-2"
                   >
-                    <div className="font-bold">Git Hub</div>
+                    <div className="font-bold">GitHub</div>
                     <div className="flex items-center justify-center">
                       <FaGithub className="w-5 h-5 " />
                     </div>
                   </a>
                 </div>
               </div>
-            </div>
+            </article>
           );
         })}
       </div>

@@ -7,27 +7,25 @@ export default function Home() {
       <div className="mx-auto ">
         <div>
           <p className="text-sm text-secondary-900 font-bold bg-secondary-200 p-1 rounded-2xl inline">
-            &lt;/&gt; Frontend React Developer
+            &lt;/&gt; Fullstack Developer
           </p>
         </div>
-        <div className="mt-4">
-          <div className="text-2xl font-bold">Hi, I'm</div>
-          <div className="text-4xl font-extrabold text-secondary-700">
-            Alagammai
-          </div>
-          <div className="text-4xl font-extrabold">Lakshmanan</div>
-        </div>
+        <h1 className="mt-4 text-4xl font-extrabold">
+          <span className="block text-2xl font-bold">Hi, I'm</span>
+          <span className="block text-secondary-700">Alagammai</span>
+          <span className="block">Lakshmanan</span>
+        </h1>
         <div className="mt-3">
-          <p className="text-sm text-stone-500 max-w-sm">
-            Frontend React Developer with 3+ years of experience building
-            scalable and responsible web applications using modern technologies.
+          <p className="text-sm text-stone-600 max-w-sm">
+            Fullstack Developer with 3+ years of experience building scalable
+            and responsible web applications using modern technologies.
           </p>
         </div>
         <div className="mt-4">
           <div className="flex flex-col md:flex-row gap-4">
             <a
               href="#projects"
-              className="px-2 md:px-5 py-2 bg-primary-900 rounded-2xl text-white  text-xs md:text-sm hover:bg-secondary-900 transition-colors duration-500"
+              className="px-2 md:px-5 py-2 bg-primary-900 rounded-2xl text-white text-xs md:text-sm hover:bg-secondary-900 hover:-translate-y-0.5 hover:shadow-md transition-all duration-200"
             >
               <div className="flex flex-row items-center justify-center gap-2">
                 <div>View My Work</div> <ArrowRightIcon className="w-5 h-5" />
@@ -35,7 +33,7 @@ export default function Home() {
             </a>
             <a
               href="#contact"
-              className="px-2 md:px-5 py-2 border-2 border-transparent bg-white rounded-2xl text-black text-xs md:text-sm hover:border-2 hover:border-primary-900"
+              className="px-2 md:px-5 py-2 border-2 border-transparent bg-white rounded-2xl text-black text-xs md:text-sm hover:border-primary-900 hover:-translate-y-0.5 hover:shadow-md transition-all duration-200"
             >
               <div className="flex flex-row items-center justify-center gap-2">
                 <EnvelopeIcon className="w-5 h-5" />
@@ -54,7 +52,8 @@ export default function Home() {
                 href="https://github.com/alagammaiL"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 bg-transparent rounded-full hover:bg-secondary-300  flex items-center justify-center"
+                aria-label="GitHub profile (opens in a new tab)"
+                className="w-8 h-8 bg-transparent rounded-full hover:bg-secondary-300 flex items-center justify-center hover:-translate-y-0.5 transition-all duration-200"
               >
                 <FaGithub className="h-5 w-5" />
               </a>
@@ -62,15 +61,15 @@ export default function Home() {
                 href="https://www.linkedin.com/in/alagammai-lakshmanan100398/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 bg-transparent rounded-full hover:bg-secondary-300  flex items-center justify-center"
+                aria-label="LinkedIn profile (opens in a new tab)"
+                className="w-8 h-8 bg-transparent rounded-full hover:bg-secondary-300 flex items-center justify-center hover:-translate-y-0.5 transition-all duration-200"
               >
                 <FaLinkedin className="h-5 w-5" />
               </a>
               <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=alagulakshmanan10398@gmail.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-8 h-8 bg-transparent rounded-full hover:bg-secondary-300  flex items-center justify-center"
+                href="mailto:alagulakshmanan10398@gmail.com"
+                aria-label="Email Alagammai Lakshmanan"
+                className="w-8 h-8 bg-transparent rounded-full hover:bg-secondary-300 flex items-center justify-center hover:-translate-y-0.5 transition-all duration-200"
               >
                 <FaEnvelope className="h-5 w-5" />
               </a>
@@ -82,7 +81,9 @@ export default function Home() {
         <div className="relative w-56 h-56 ">
           <img
             src="/Profile-pic.png"
-            alt="my-profile"
+            alt="Portrait of Alagammai Lakshmanan"
+            width={360}
+            height={360}
             className="z-30 object-cover w-full h-full "
           />
 

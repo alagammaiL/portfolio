@@ -52,10 +52,10 @@ const skillCategory = [
 export default function Skills() {
   return (
     <div>
-      <div className="flex items-center flex-col justify-center uppercase font-extrabold text-secondary-900">
+      <h2 className="flex flex-col items-center justify-center uppercase font-extrabold text-secondary-900">
         My Skills
-        <div className="w-16 border-2 border-secondary-600"></div>
-      </div>
+        <span aria-hidden="true" className="w-16 border-2 border-secondary-600" />
+      </h2>
       <p className="mx-auto mt-8 max-w-2xl text-gray-500 mb-10">
         Technologies and tools I use to build modern, responsive, and scalable
         web applications.
@@ -64,7 +64,7 @@ export default function Skills() {
         {skillCategory.map((category) => {
           return (
             <div
-              className="flex flex-col gap-4 group  bg-secondary-100 rounded-xl p-5 shadow-xl hover:bg-secondary-200 transition-all duration-500"
+              className="flex flex-col gap-4 group bg-secondary-100 rounded-xl p-5 shadow-xl hover:bg-secondary-200 hover:-translate-y-1 transition-all duration-200"
               key={category.name}
             >
               <div className="flex flex-row gap-2">

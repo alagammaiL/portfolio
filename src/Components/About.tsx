@@ -7,9 +7,9 @@ import {
 export default function About() {
   return (
     <div className="flex flex-col gap-4">
-      <p className="text-secondary-900 text-xs uppercase font-extrabold">
+      <h2 className="text-secondary-900 text-xs uppercase font-extrabold">
         About me
-      </p>
+      </h2>
       <div className="grid  grid-cols-1  xl:grid-cols-[1fr_auto] gap-4 ">
         <div className="font-bold">
           <p className="text-lg md:text-2xl">Passionate About creating </p>
@@ -17,7 +17,7 @@ export default function About() {
             <span className="text-secondary-900">clean</span> and{" "}
             <span className="text-secondary-900">efficient</span> code.
           </p>
-          <div className="text-xs md:text-sm text-stone-500">
+          <div className="text-xs md:text-sm text-stone-600">
             I enjoy building user-friendly, responsive and performant
             applications with a focus on clean code, reusablity and great user
             experience
@@ -31,7 +31,7 @@ export default function About() {
             <div className="flex flex-col ">
               <p className="text-2xl font-extrabold">3+</p>
               <p className="text-xs font-bold">Years Experience</p>
-              <p className="text-xs text-stone-500">Frontend Development</p>
+              <p className="text-xs text-stone-600">Fullstack Development</p>
             </div>
           </div>
           <div className="flex flex-col gap-4 bg-secondary-100 p-4 rounded-xl shadow-md">
@@ -41,7 +41,7 @@ export default function About() {
             <div className="flex flex-col ">
               <p className="text-2xl font-extrabold">15+</p>
               <p className="text-xs font-bold">Projects Completed</p>
-              <p className="text-xs text-stone-500">Personal and Client Work</p>
+              <p className="text-xs text-stone-600">Personal and Client Work</p>
             </div>
           </div>
           <div className="flex flex-col gap-4 bg-secondary-100 p-4 rounded-xl shadow-md">
@@ -51,7 +51,7 @@ export default function About() {
             <div className="flex flex-col ">
               <p className="text-2xl font-extrabold">555K+</p>
               <p className="text-xs font-bold">Agents Impacted</p>
-              <p className="text-xs text-stone-500">Insurance Portal</p>
+              <p className="text-xs text-stone-600">Insurance Portal</p>
             </div>
           </div>
           <div className="flex flex-col gap-4 bg-secondary-100 p-4 rounded-xl shadow-md">
@@ -61,7 +61,7 @@ export default function About() {
             <div className="flex flex-col ">
               <p className="text-xs font-bold">Always </p>
               <p className="text-xs font-bold">Learning</p>
-              <p className="text-xs text-stone-500">Exploring New Tech</p>
+              <p className="text-xs text-stone-600">Exploring New Tech</p>
             </div>
           </div>
         </div>
